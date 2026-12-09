@@ -1,32 +1,13 @@
-# React + TypeScript + Vite
+# R-IIT Bharat Mentors
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A coaching and practice platform for students preparing for JEE and NEET.
 
-Currently, two official plugins are available:
+[Live website](https://riit-bharat-mentors-uu3f.onrender.com/) · [Student studio](https://riit-bharat-mentors-uu3f.onrender.com/learn) · [Deployed source and setup guide](https://github.com/sahithya9550/coaching-platform/tree/riit-bharat-launch)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What you can explore
 
-## React Compiler
+- Browse coaching programs and request an introductory lesson.
+- Open the student studio for practice tests, scoring, and topic-level feedback.
+- See the deployed branch README for local setup, storage, and application architecture.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+The live service deploys the `riit-bharat-launch` branch. The default branch contains a separate Vite frontend.
