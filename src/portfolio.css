@@ -1,0 +1,60 @@
+.hero {
+  isolation: isolate;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 12px -2vw 10px;
+  border-radius: 40px;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 68% 30%, #d4e9d9 0, transparent 54%),
+    repeating-linear-gradient(0deg,transparent 0 28px,#455c4e15 29px 30px),
+    repeating-linear-gradient(90deg,#f4f5e977 0 28px,#455c4e15 29px 30px);
+  mask-image: radial-gradient(ellipse at 55% 52%,#000 23%,#0009 58%,transparent 85%);
+}
+.hero h1 { line-height: 1.02; letter-spacing: -.045em; }
+.hero .photo-frame {
+  border-radius: 38px 110px 30px 30px;
+  border: 1px solid #a5b4a4;
+  box-shadow: 0 24px 60px #233d3640;
+}
+.hero .floating-note {
+  border-radius: 15px;
+  backdrop-filter: blur(14px);
+  background: #fffff2ef;
+  border-color: #d3ded0;
+}
+.hero .formula { border-radius: 8px; }
+.program-tabs { gap: .35rem; }
+.program-tabs button { border-radius: 12px 12px 0 0; }
+.program-panel {
+  margin-top: .9rem;
+  border: 1px solid #cbd8ce;
+  border-radius: 24px;
+  padding: clamp(1.2rem,4vw,3.25rem);
+  background: radial-gradient(ellipse at 85% 90%,#c5decd,transparent 55%),#f3f8ed;
+}
+.principles article, .price-card, .calculator, .demo-form-card, .learning .studio-card {
+  border-radius: 22px;
+  border: 1px solid #d2ded4;
+  box-shadow: 0 15px 40px #1537290c;
+}
+.principles article { background: #fffdf7; padding: clamp(.8rem,2vw,1.5rem); }
+.learning .auth-grid {
+  gap: clamp(2rem,6vw,6rem);
+  padding: clamp(1rem,4vw,3rem);
+  border-radius: 26px;
+  border: 1px solid #d2ded4;
+  background: radial-gradient(ellipse at 12% 0%,#d9ebcd,transparent 58%),#fdfbf3;
+}
+@media(max-width:680px) {
+  .hero .photo-frame { border-radius: 32px 72px 22px 22px; }
+  .learning .auth-grid { padding: 1rem; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+  .button { transition: none; }
+  .button:hover { transform: none; }
+}
