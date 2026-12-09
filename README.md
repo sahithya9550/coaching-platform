@@ -19,7 +19,7 @@
 | Workflow | Where to start |
 | --- | --- |
 | Coaching | Compare JEE, NEET and Foundation programs, then request an introductory lesson. |
-| Study planning | Open the Study Guide from the homepage for a plan based on subject and time. |
+| Study planning | Open the Study Guide from the homepage to build and download a timed plan. |
 | Timed practice | Open the student studio to take a test and review marks and topic-level results. |
 
 ## Architecture
