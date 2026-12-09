@@ -58,3 +58,7 @@
   .button { transition: none; }
   .button:hover { transform: none; }
 }
+
+.practice-plan { margin: 1rem 0; padding: .9rem 1rem; border: 1px solid #cbd8ce; border-radius: 12px; background: #f3f8ed; }
+.practice-plan summary { cursor: pointer; font-weight: 650; }
+.practice-plan ol { margin: .7rem 0; padding-inline-start: 1.25rem; }

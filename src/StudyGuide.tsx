@@ -10,6 +10,13 @@ export default function StudyGuide({ demoHref }: { demoHref: string }) {
  const [minutes, setMinutes] = useState(60);
  const [question, setQuestion] = useState('');
  const [exchange, setExchange] = useState<{question: string; answer: Answer} | null>(null);
+ const blocks = [
+  { label: 'Recall key ideas', duration: Math.floor(minutes * .2) },
+  { label: 'Solve problems without hints', duration: Math.floor(minutes * .5) },
+  { label: 'Review mistakes and choose a follow-up', duration: minutes - Math.floor(minutes * .2) - Math.floor(minutes * .5) },
+ ];
+ const plan = [`${exam} study session (${minutes} minutes)`, ...blocks.map(block => `${block.duration} min — ${block.label}`)].join('\n');
+ const planHref = `data:text/plain;charset=utf-8,${encodeURIComponent(plan)}`;
  const [busy, setBusy] = useState(false);
  const [error, setError] = useState('');
 
@@ -48,6 +55,11 @@ export default function StudyGuide({ demoHref }: { demoHref: string }) {
     <label>Exam<select value={exam} onChange={e=>setExam(e.target.value)}><option>JEE</option><option>NEET</option><option value="Foundation">Classes 9–10</option></select></label>
     <label>Study time<select value={minutes} onChange={e=>setMinutes(Number(e.target.value))}>{[30,45,60,90].map(time=><option key={time} value={time}>{time} min</option>)}</select></label>
    </div>
+   <details className="practice-plan">
+    <summary>Build a timed study plan</summary>
+    <ol>{blocks.map(block => <li key={block.label}><strong>{block.duration} min</strong> · {block.label}</li>)}</ol>
+    <a className="text-link" href={planHref} download="bharat-study-plan.txt">Download this plan <ArrowRight size={16}/></a>
+   </details>
    <div className="guide-prompts">{suggestions.map(s=><button type="button" key={s} disabled={busy} onClick={()=>void ask(s)}>{s}</button>)}</div>
    <div className="guide-result" aria-live="polite">
     {busy && <p>Preparing your suggestion…</p>}

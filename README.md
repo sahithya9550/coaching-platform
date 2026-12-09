@@ -30,6 +30,8 @@ Independent React + Node application. The core app and guided study assistant ru
 
 ## Bharat Study Guide
 
+Use **Build a timed study plan** to split a session into recall, practice, and review. The text download uses the selected exam and time and works without a model request.
+
 The homepage study assistant offers guided JEE, NEET and Foundation study suggestions with no external service. To optionally enable generated replies, set `STUDY_GUIDE_AI_ENABLED=true` and `OPENAI_API_KEY` in the server environment. The default model is `gpt-5-mini` and can be overridden with `STUDY_GUIDE_OPENAI_MODEL`. Generated replies are subject to the API account’s usage charges. The app uses guided replies when AI is disabled or the model service is unavailable. It sends only the selected exam, study time and entered question, and does not save chat history. Keep personal information out of prompts.
 
 ## Install on Android or iPhone
